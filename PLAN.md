@@ -10,10 +10,14 @@ continue-implementation
 
 ### continue-implementation — Continue implementation and resolve known failures
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
+
+Implementation: `app/array_unique_fix.js - Corrected array_unique() implementation using pure lexical comparison to avoid non-transitive comparison bug in zendi_smart_strcmp()`
+
+Tests: `tests/array_unique_test.js - 12 tests passing covering bug report case, mixed string orders, edge cases, SORT_STRING/SORT_NATURAL, empty/single-element arrays, numeric integers, string duplicates, numeric string uniqueness ("01"/"1"), and real-world scenario`
 
 ---
 
